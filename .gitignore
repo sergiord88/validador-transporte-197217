@@ -1,0 +1,21 @@
+# Datos (No subir)
+CARGA LP MES SIGUIENTE/
+LP CORREGIDOS/
+INFORME/
+*.csv
+*.xlsx
+*.log
+
+# Entorno y Python
+__pycache__/
+*.pyc
+.env
+.venv/
+venv/
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Gemini Agent
+.gemini/
